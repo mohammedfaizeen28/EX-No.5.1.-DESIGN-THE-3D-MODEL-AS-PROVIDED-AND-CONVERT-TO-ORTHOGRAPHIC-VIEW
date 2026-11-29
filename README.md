@@ -20,7 +20,8 @@ To create orthographic view of given 3D model
 
 3.then we extrude and draw the appropriate shapes then trim and extrude again.
 
-<img width="1188" height="702" alt="image" src="https://github.com/user-attachments/assets/b841c1e4-f27a-49d3-9763-86c52076d8dd" />
+<img width="922" height="632" alt="image" src="https://github.com/user-attachments/assets/40bb9a85-39ad-45ef-b880-864077d5cebf" />
+
 
 4.create an offset plane in the centre then create sketch using fillets and rectangles.
 
